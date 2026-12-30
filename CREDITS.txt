@@ -1,0 +1,8 @@
+Grenze Gotisch font (src/ui/fonts): Copyright 2020 The Grenze Gotisch Project Authors (Omnibus-Type), SIL Open Font License 1.1, https://openfontlicense.org
+Grenze font (letter L of the wordmark picture): Copyright 2019 The Grenze Project Authors (Omnibus-Type), SIL Open Font License 1.1, https://openfontlicense.org
+Ponomar font (src/ui/fonts, subset for the Mongolian version): Copyright 2025 The Ponomar Project Authors (https://github.com/slavonic/Ponomar), SIL Open Font License 1.1, https://openfontlicense.org
+Alegreya Sans font (src/ui/fonts): Copyright The Alegreya Sans Project Authors (Juan Pablo del Peral, Huerta Tipografica), SIL Open Font License 1.1, https://openfontlicense.org
+Voices: our own 8-bit synthesizer (src/audio/bit.js); no recordings, no samples of anyone.
+Sound layers heavy, thunder, roar (public/sfx): generated for this game with Mirelo SFX 2.0 through the project's Higgsfield account; all other sounds and music are synthesized by our own code
+Jolt Physics (jolt-physics on npm, WASM build loaded for breaking things): Copyright 2021 Jorrit Rouwe, MIT License, https://github.com/jrouwe/JoltPhysics.js
+public/models/*.glb, public/tex/*: our own procedural sculpting and materials (assets-src/), no outside assets.
